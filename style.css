@@ -1,0 +1,199 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+body {
+    
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #311042 100%);
+    color: #f8fafc;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-bottom: 50px;
+}
+
+
+nav {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.03);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 40px;
+}
+
+nav ul li a {
+    color: #94a3b8;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    letter-spacing: 0.1rem;
+    transition: all 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: #38bdf8; /* Bright neon blue on hover */
+    text-shadow: 0 0 10px rgba(56, 189, 248, 0.5);
+}
+
+
+#intro {
+    margin-top: 60px;
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: goldenrod;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+}
+
+
+.details {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: 90%;
+    max-width: 550px;
+    padding: 18px 25px;
+    margin: 10px 0;
+    border-radius: 12px;
+    font-size: 1.05rem;
+    font-weight: 400;
+    letter-spacing: 0.5px;
+    color: #e2e8f0;
+    display: flex;
+    justify-content: space-between; 
+    transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.details:hover {
+    transform: translateY(-2px);
+    border-color: rgba(192, 132, 252, 0.4);
+    background: rgba(255, 255, 255, 0.08);
+}
+
+
+.details::first-letter {
+    color: #38bdf8;
+    font-weight: 600;
+}
+
+h1:not(#intro) {
+    margin-top: 60px;
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    background: linear-gradient(to right, #38bdf8, #c084fc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-transform: uppercase;
+    margin-bottom: 40px;
+}
+
+
+h2:not(.details) {
+    font-size: 1.3rem;
+    color: #94a3b8;
+    letter-spacing: 1.5px;
+    margin-bottom: 25px;
+    font-weight: 600;
+    text-align: center;
+}
+
+
+h3 {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    width: 90%;
+    max-width: 400px;
+    padding: 16px 25px;
+    margin: 12px auto;
+    border-radius: 10px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    letter-spacing: 1px;
+    color: #f1f5f9;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+
+h3::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 4px;
+    background: linear-gradient(to bottom, #38bdf8, #a855f7);
+    opacity: 0.7;
+    transition: width 0.3s ease;
+}
+
+
+h3:hover {
+    transform: translateY(-3px) scale(1.02);
+    border-color: rgba(56, 189, 248, 0.3);
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+h3:hover::before {
+    width: 8px; 
+    opacity: 1;
+}
+
+
+
+
+h2:not(.details) {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    width: 90%;
+    max-width: 500px;
+    padding: 20px;
+    margin: 15px auto;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #e2e8f0;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+}
+
+
+
+
+
+h2:not(.details):hover {
+    background: rgba(255, 255, 255, 0.07);
+    border-color: rgba(56, 189, 248, 0.4);
+    transform: translateX(5px); 
+    box-shadow: -5px 5px 15px rgba(56, 189, 248, 0.05);
+}
+
+
+h2:empty {
+    display: none;
+}
